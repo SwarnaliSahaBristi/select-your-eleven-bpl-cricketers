@@ -1,0 +1,122 @@
+[
+  {
+    "Player_image": "https://i.ibb.co.com/4nDCjhsY/shakib.jpg",
+    "Player_name": "Shakib Al Hasan",
+    "Player_country": "Bangladesh",
+    "Playing_role": "All-rounder",
+    "Rating": 9.3,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Slow left-arm orthodox",
+    "Price": 750000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/5Wsg9zQp/tamim.jpg",
+    "Player_name": "Tamim Iqbal",
+    "Player_country": "Bangladesh",
+    "Playing_role": "Batsman",
+    "Rating": 8.4,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Right-arm offbreak",
+    "Price": 680000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/jvF6xKJD/mustafizur.jpg",
+    "Player_name": "Mustafizur Rahman",
+    "Player_country": "Bangladesh",
+    "Playing_role": "Bowler",
+    "Rating": 8.9,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Left-arm fast-medium",
+    "Price": 610000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/Kc2HNPG4/andre.jpg",
+    "Player_name": "Andre Russell",
+    "Player_country": "West Indies",
+    "Playing_role": "All-rounder",
+    "Rating": 9.0,
+    "Bating_style": "Right-hand bat",
+    "Bowling_style": "Right-arm fast",
+    "Price": 130000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/1JQV5dRS/download.jpg",
+    "Player_name": "Chris Gayle",
+    "Player-country": "West Indies",
+    "Playing_role": "Batsman",
+    "Rating": 8.1,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Right-arm offbreak",
+    "Price": 160000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/xK5Htmqb/ali.jpg",
+    "Player_name": "Moeen Ali",
+    "Player_country": "England",
+    "Playing_role": "All-rounder",
+    "Rating": 8.3,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Right-arm offbreak",
+    "Price": 105000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/LzTGSX17/rasid.jpg",
+    "Player_name": "Rashid Khan",
+    "Player_country": "Afghanistan",
+    "Playing_role": "Bowler",
+    "Rating": 9.1,
+    "Bating_style": "Right-hand bat",
+    "Bowling_style": "Legbreak",
+    "Price": 145000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/G394Yk8N/miraz.jpg",
+    "Player_name": "Mehidy Hasan Miraz",
+    "Player_country": "Bangladesh",
+    "Playing_role": "All-rounder",
+    "Rating": 8.1,
+    "Bating_style": "Right-hand bat",
+    "Bowling_style": "Right-arm offbreak",
+    "Price": 550000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/ksfbFm3q/liton.jpg",
+    "Player_name": "Liton Das",
+    "Player_country": "Bangladesh",
+    "Playing_role": "Batsman",
+    "Rating": 8.4,
+    "Bating_style": "Right-hand bat",
+    "Bowling_style": "N/A",
+    "Price": 600000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/4nz7dnWT/shanto.jpg",
+    "Player_name": "Najmul Hossain Shanto",
+    "Player_country": "Bangladesh",
+    "Playing_role": "Batsman",
+    "Rating": 8.0,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Slow left-arm orthodox",
+    "Price": 480000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/HLwNnYhz/dawid.jpg",
+    "Player_name": "Dawid Malan",
+    "Player_country": "England",
+    "Playing_role": "Batsman",
+    "Rating": 8.5,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Legbreak",
+    "Price": 115000
+  },
+  {
+    "Player_image": "https://i.ibb.co.com/yntDTJ5q/atif.jpg",
+    "Player_name": "Afif Hossain",
+    "Player_country": "Bangladesh",
+    "Playing_role": "All-rounder",
+    "Rating": 7.8,
+    "Bating_style": "Left-hand bat",
+    "Bowling_style": "Right-arm offbreak",
+    "Price": 420000
+  }
+]
